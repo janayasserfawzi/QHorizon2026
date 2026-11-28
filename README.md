@@ -9,14 +9,14 @@
 ## Repo layout
 | Path | Owner | What |
 |---|---|---|
-| `data_prep.py`, `make_splits.py`, `data/` | Person 1 | Loading, scaling to [0, pi], frozen splits in `data/splits/` |
-| `Kernel/` | Person 2 | `QuantumKernelSVM` and experiment runner |
-| `VQC/` | Person 3 | VQC (PennyLane) and experiments |
-| `baselines.py` | Person 1 | Classical baselines (tuned by CV on train only) |
-| `check_results.py` | Person 1 | Checks all result CSVs, writes `all_results.csv` and `summary_mean_std.csv` |
-| `analysis/` | Person 4 | `plot_results.py`, `noise_experiments.py` |
+| `data_prep.py`, `make_splits.py`, `data/` | Jana Fawzi | Loading, scaling to [0, pi], frozen splits in `data/splits/` |
+| `Kernel/` | Yasmine Alaa | `QuantumKernelSVM` and experiment runner |
+| `VQC/` | Jana Salama | VQC (PennyLane) and experiments |
+| `baselines.py` | Jana Fawzi | Classical baselines (tuned by CV on train only) |
+| `check_results.py` | Jana Fawzi | Checks all result CSVs, writes `all_results.csv` and `summary_mean_std.csv` |
+| `analysis/` | Janna Bassem | `plot_results.py`, `noise_experiments.py` |
 | `results/` | everyone | One CSV per person, same columns (see below) |
-| `report/` | Person 4 | Report source and figures |
+| `report/` | Janna Bassem | Report source and figures |
 
 ## Reproduce
 ```bash
